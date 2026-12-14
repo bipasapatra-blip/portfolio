@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "title": "Dr Bipasa Bimalendu Patra | HoD & Associate Professor",
+    "description": "Teaching, research and publications of Dr Bipasa Bimalendu Patra.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "none",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr Bipasa Bimalendu Patra",
+    "role": "Hod & Associate Professor, Electrical Engineering",
+    "institution": "G H Raisoni College of Engineering & Management, Jalgaon",
+    "tagline": "I teach Electrical engineering subjects like EMF, EDC, and also renewable energy applications pertaing to electrical engineering and I help students turn ideas into working projects.",
+    "photo": "/profile.jpg",
+    "email": "bipasa.patra@raisoni.net",
+    "phone": "+919730776353",
+    "location": "Maharashtra, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "http://www.linkedin.com/in/dr-bipasa-patra-12b827163"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=bDibYLgAAAAJ"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "Dr. Bipasa Bimalendu Patra is an accomplished academician, researcher, and institutional administrator currently serving as Head of the Department & Associate Professor in Electrical Engineering at G H Raisoni College of Engineering & Management (GHRCEM), Jalgaon. With a teaching experience of 15+ years.\n\nHolding a Ph.D. in Electrical & Electronics Engineering alongside dual M.Tech. degrees in Electrical Power Systems (8.87 CGPA) and VLSI Design (9.60 CGPA), she bridges hardware-level precision with macro-scale smart grid and renewable energy architectures.\n\nBeyond research, she has spearheaded institutional quality transformations as Associate Director IQAC at Brainware University, Kolkata, and Dean IQAC / Dean Research / NBA Coordinator across leading engineering institutions, driving NAAC Binary Accreditation, UGC IDP implementation, and industry-academia MoUs.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "Peer-reviewed research across Scopus (12), IEEE Xplore (4), Web of Science e-SCI (1), Springer (1), UGC Care (4), National (10), plus 12 Book Chapters (Wiley, CRC Press/Taylor & Francis, Springer) and 4 Authored Books.",
+      "items": [
+        "Machine Learning",
+        "AI in Education",
+        "Natural Language Processing",
+        "Learning Analytics"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "15+ Years of Teaching & Leadership Experience\nProgressive academic career spanning 12 positions from Lecturer (2010) to Associate Professor, Head of Department, Dean Research, Dean IQAC, and Associate Director IQAC.",
+      "items": [
+        {
+          "title": "Associate Professor",
+          "subtitle": "G H Raisoni College of Engineering & Management (GHRCEM), Jalgaon",
+          "period": "2019 - Present",
+          "description": "Serving as Head of Department, Internal Committee & NEP Cell Chairperson, and IEI Chapter Institute Coordinator."
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Previous College",
+          "period": "2013 - 2019",
+          "description": "Editorial Boards, Peer Review & Academic Events\nContributing to international scholarly standards as a Journal Editor, Web of Science / IEEE Reviewer, Conference Convenor, and lifelong learner across 45+ FDPs and STTPs."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. in Electrical Engineering",
+          "subtitle": "Orinetal University",
+          "period": "2023",
+          "description": "Thesis on Harmonic Optimization for PV System Using Multilevel Inverter with Modified Switching Technique"
+        },
+        {
+          "title": "M.Tech in Electrical Power System",
+          "subtitle": "RGPV, Bhopal",
+          "period": "2014",
+          "description": "Thesis Topic: Power Quality Improvement by Shunt Active Power Filter using PI Control and P-Q Theory"
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "Basic Electrical Engineering\nElectrical Drives and Contro\nPower System Engineering\nElectro Magnetic Fields",
+      "items": [
+        {
+          "title": "RDES",
+          "description": "Supervised model bulding and working on EV and Battery Health Monotoring",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 7"
+          ]
+        },
+        {
+          "title": "",
+          "description": "",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 3"
+          ]
+        },
+        {
+          "title": "",
+          "description": "",
+          "link": "",
+          "tags": [
+            "Workshop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "\"Optimization of Solar Energy Using MPPT Techniques and Industry 4.0 Modelling\"",
+          "subtitle": "Published in Sustainable Operations and Computers (Elsevier / Scopus Indexed, ISSN: 2666-4127) • Co-authored with Dr. Pragya Nema, Mohd Zaheen Khan & Osama Khan.",
+          "year": "2024",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "15+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "2500+",
+          "label": "Students taught"
+        },
+        {
+          "value": "21",
+          "label": "Research papers"
+        },
+        {
+          "value": "40",
+          "label": "Projects guided"
+        },
+        {
+          "value": "10",
+          "label": "Patents Published"
+        },
+        {
+          "value": "2",
+          "label": "Design Patents granted"
+        },
+        {
+          "value": "7",
+          "label": "Copyrights"
+        },
+        {
+          "value": "NPTEL STAR ",
+          "label": "NPTEL ENTHUSIASTS , NPTEL DISCIPLINE STARS, NPTEL SUPERSTAR and NPTEL MEGASTARS"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
