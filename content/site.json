@@ -11,7 +11,7 @@
     "font": "modern",
     "layout": "classic",
     "rounded": true,
-    "effect3d": "none",
+    "effect3d": "globe",
     "spline": ""
   },
   "profile": {
