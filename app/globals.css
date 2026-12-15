@@ -154,6 +154,12 @@ img {
   font-size: 1.2rem;
   color: var(--muted);
 }
+.institution {
+  margin-top: 6px;
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: 600;
+}
 .tagline {
   font-size: 1.08rem;
   max-width: 60ch;

@@ -62,9 +62,9 @@ function Hero({ p, t }) {
       )}
       <div className="wrap hero-inner">
         <div className="hero-text">
-          {p.institution && <div className="eyebrow">{p.institution}</div>}
           <h1>{p.name}</h1>
           {p.role && <div className="role">{p.role}</div>}
+          {p.institution && <div className="institution">{p.institution}</div>}
           {p.tagline && <p className="tagline">{p.tagline}</p>}
           <div className="hero-actions">
             {p.ctaText && (
