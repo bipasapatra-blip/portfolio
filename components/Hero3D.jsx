@@ -98,7 +98,7 @@ function startScene(THREE, host, effect, primary, accent, dark, reduced) {
     };
   } else if (effect === "globe") {
     group.add(new THREE.Mesh(new THREE.IcosahedronGeometry(2.6, 3),
-      new THREE.MeshBasicMaterial({ color: c1, wireframe: true, transparent: true, opacity: 0.28 })));
+      new THREE.MeshBasicMaterial({ color: c1.clone().lerp(c2, 0.68), wireframe: true, transparent: true, opacity: 0.45 })));
     const n = 700, pos = new Float32Array(n * 3);
     for (let i = 0; i < n; i++) { // evenly spread points (Fibonacci sphere)
       const y = 1 - (i / (n - 1)) * 2, r = Math.sqrt(1 - y * y), th = i * Math.PI * (3 - Math.sqrt(5));

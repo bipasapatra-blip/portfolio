@@ -22,6 +22,10 @@
 html {
   scroll-behavior: smooth;
 }
+.site :focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--primary) 70%, white);
+  outline-offset: 3px;
+}
 body {
   margin: 0;
 }
@@ -84,6 +88,7 @@ img {
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 8px 28px rgba(18, 54, 29, 0.06);
 }
 .nav-inner {
   display: flex;
@@ -112,12 +117,14 @@ img {
   border: 1px solid var(--line);
   border-radius: 999px;
   background: color-mix(in srgb, var(--primary) 5%, var(--bg));
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
 .site .nav .nav-links a:hover,
 .site .nav .nav-links a:focus-visible {
   color: var(--primary);
   border-color: color-mix(in srgb, var(--primary) 35%, var(--line));
   background: color-mix(in srgb, var(--primary) 12%, var(--bg));
+  transform: translateY(-1px);
 }
 
 /* Hero */
@@ -179,6 +186,11 @@ img {
   font-weight: 600;
   font-size: 0.95rem;
   border: 1px solid transparent;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+.site .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(8, 41, 22, 0.18);
 }
 .site .btn-primary {
   background: var(--primary);
@@ -212,12 +224,14 @@ img {
 /* Sections */
 .section {
   padding: 64px 0;
+  scroll-margin-top: 92px;
 }
 .section:nth-of-type(even) {
   background: color-mix(in srgb, var(--primary) 4%, var(--bg-alt));
 }
 .section h2 {
   font-size: 1.75rem;
+  letter-spacing: -0.025em;
   margin: 0 0 24px;
   position: relative;
   padding-bottom: 10px;
@@ -309,6 +323,12 @@ img {
   border-radius: var(--radius);
   padding: 20px;
   border-top: 4px solid var(--primary);
+  box-shadow: 0 10px 28px rgba(18, 54, 29, 0.06);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(18, 54, 29, 0.12);
 }
 .card p {
   margin: 8px 0 12px;
@@ -324,8 +344,16 @@ img {
   display: flex;
   justify-content: space-between;
   gap: 20px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line);
+  padding: 15px 18px;
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.plist li:hover {
+  border-color: color-mix(in srgb, var(--primary) 35%, var(--line));
+  box-shadow: 0 8px 22px rgba(18, 54, 29, 0.07);
 }
 .year {
   color: var(--muted);
@@ -344,6 +372,12 @@ img {
   border-radius: var(--radius);
   padding: 22px;
   text-align: center;
+  box-shadow: 0 10px 28px rgba(18, 54, 29, 0.06);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.stat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(18, 54, 29, 0.12);
 }
 .stat-value {
   font-size: 2.2rem;
@@ -464,6 +498,9 @@ img {
   .hero-media {
     order: -1;
   }
+  .hero.hero-3d .hero-text {
+    padding: 18px;
+  }
   .avatar {
     width: 140px;
     height: 140px;
@@ -517,10 +554,48 @@ img {
   border: 0;
 }
 .hero-3d .hero-text {
-  background: color-mix(in srgb, var(--bg) 62%, transparent);
-  backdrop-filter: blur(3px);
-  padding: 18px 22px;
-  border-radius: var(--radius);
+  background: linear-gradient(135deg, rgba(7, 37, 21, 0.72), rgba(7, 37, 21, 0.38));
+  border: 1px solid rgba(227, 255, 231, 0.2);
+  box-shadow: 0 24px 70px rgba(4, 25, 13, 0.22);
+  backdrop-filter: blur(12px);
+  padding: 26px 30px;
+  border-radius: calc(var(--radius) + 4px);
+}
+.hero.hero-3d {
+  color: #f3fff5;
+  background:
+    radial-gradient(ellipse at 78% 28%, rgba(132, 204, 22, 0.2), transparent 35%),
+    linear-gradient(125deg, #092719 0%, #14532d 52%, #0b2b1c 100%);
+}
+.hero-3d .hero3d {
+  opacity: 0.88;
+}
+.hero-3d .role,
+.hero-3d .tagline,
+.hero-3d h1 {
+  color: #f3fff5;
+}
+.hero-3d .institution {
+  color: #c6f6a0;
+}
+.hero-3d .btn-ghost {
+  color: #f3fff5;
+  border-color: rgba(232, 255, 235, 0.3);
+  background: rgba(6, 39, 21, 0.48);
+}
+.hero-3d .btn-ghost:hover {
+  background: rgba(132, 204, 22, 0.22);
+  border-color: rgba(198, 246, 160, 0.7);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
 /* Spline scenes are interactive: let the mouse reach them, except on the buttons and links */
 .hero-spline .hero3d {
