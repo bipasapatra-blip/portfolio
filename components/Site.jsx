@@ -237,7 +237,7 @@ export default function Site({ data }) {
           </a>
           <nav className="nav-links" aria-label="Sections">
             {sections.map((s) => (
-              <a key={s.id} href={"#" + s.id}>
+              <a key={s.id} className="nav-tab" href={"#" + s.id}>
                 {s.title}
               </a>
             ))}

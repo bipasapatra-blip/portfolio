@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Dr Bipasa Bimalendu Patra | HoD & Associate Professor",
-    "description": "Teaching, research and publications of Dr Bipasa Bimalendu Patra.",
+    "title": "Dr Bipasa Bimalendu Patra | Electrical Engineering Academic",
+    "description": "Academic profile, research, publications, teaching and leadership of Dr Bipasa Bimalendu Patra.",
     "footer": "Built with Next.js"
   },
   "theme": {
-    "primary": "#1e40af",
-    "accent": "#f59e0b",
+    "primary": "#166534",
+    "accent": "#84cc16",
     "background": "light",
     "font": "modern",
     "layout": "classic",
@@ -16,9 +16,9 @@
   },
   "profile": {
     "name": "Dr Bipasa Bimalendu Patra",
-    "role": "Hod & Associate Professor, Electrical Engineering",
+    "role": "Head of Department & Associate Professor, Electrical Engineering",
     "institution": "G H Raisoni College of Engineering & Management, Jalgaon",
-    "tagline": "I teach Electrical engineering subjects like EMF, EDC, and also renewable energy applications pertaing to electrical engineering and I help students turn ideas into working projects.",
+    "tagline": "An educator and researcher in electrical engineering, renewable energy and power systems, committed to guiding students from classroom learning to practical engineering projects.",
     "photo": "/profile.jpg",
     "email": "bipasa.patra@raisoni.net",
     "phone": "+919730776353",
@@ -42,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "Dr. Bipasa Bimalendu Patra is an academician, researcher, and academic leader with more than 15 years of experience in higher education. She currently serves as Head of the Department and Associate Professor of Electrical Engineering at G H Raisoni College of Engineering & Management, Jalgaon.\n\nShe holds a Ph.D. in Electrical & Electronics Engineering and two M.Tech. degrees: Electrical Power Systems (8.87 CGPA) and VLSI Design (9.60 CGPA). Her academic background spans electrical power systems, VLSI design, and renewable energy.\n\nAlongside teaching and research, Dr. Patra has held leadership roles including Associate Director, IQAC; Dean, IQAC; Dean, Research; and NBA Coordinator. Her contributions include institutional quality assurance, accreditation initiatives, UGC IDP implementation, and strengthening industry-academia collaboration.",
+      "body": "Dr. Bipasa Bimalendu Patra is an academician, researcher, and institutional leader with more than 15 years of experience in higher education. She is Head of the Department and Associate Professor of Electrical Engineering at G H Raisoni College of Engineering & Management, Jalgaon.\n\nHer qualifications include a Ph.D. in Electrical & Electronics Engineering and M.Tech. degrees in VLSI Design (9.60/10 CGPA) and Electrical Power Systems (8.87/10 CGPA). Her doctoral research focused on harmonic optimization for photovoltaic systems using multilevel inverters.\n\nDr. Patra has held academic leadership roles in department administration, research, quality assurance, accreditation, and industry-institute collaboration. Her work spans electrical power systems, renewable energy, smart grids, VLSI, and engineering education.",
       "items": []
     },
     {
@@ -50,12 +50,13 @@
       "type": "tags",
       "title": "Research Interests",
       "visible": true,
-      "body": "Peer-reviewed research across Scopus (12), IEEE Xplore (4), Web of Science e-SCI (1), Springer (1), UGC Care (4), National (10), plus 12 Book Chapters (Wiley, CRC Press/Taylor & Francis, Springer) and 4 Authored Books.",
+      "body": "Her research and teaching interests are grounded in electrical engineering, renewable energy, power quality, smart grids, and emerging digital technologies.",
       "items": [
-        "Machine Learning",
-        "AI in Education",
-        "Natural Language Processing",
-        "Learning Analytics"
+        "Solar photovoltaic systems",
+        "Multilevel inverters and power quality",
+        "Renewable energy and smart grids",
+        "Power systems and energy management",
+        "IoT, machine learning and automation"
       ]
     },
     {
@@ -63,19 +64,79 @@
       "type": "timeline",
       "title": "Experience",
       "visible": true,
-      "body": "15+ Years of Teaching & Leadership Experience\nProgressive academic career spanning 12 positions from Lecturer (2010) to Associate Professor, Head of Department, Dean Research, Dean IQAC, and Associate Director IQAC.",
+      "body": "More than 15 years of academic experience, progressing from Lecturer and Assistant Professor roles to department leadership, research administration, and quality-assurance leadership.",
       "items": [
         {
-          "title": "Associate Professor",
-          "subtitle": "G H Raisoni College of Engineering & Management (GHRCEM), Jalgaon",
-          "period": "2019 - Present",
-          "description": "Serving as Head of Department, Internal Committee & NEP Cell Chairperson, and IEI Chapter Institute Coordinator."
+          "title": "Head of Department & Associate Professor, Electrical Engineering",
+          "subtitle": "G H Raisoni College of Engineering & Management, Jalgaon",
+          "period": "August 2025 - Present",
+          "description": "Department leadership; Internal Committee and NEP Cell Chairperson."
+        },
+        {
+          "title": "Associate Director, IQAC & Associate Professor",
+          "subtitle": "Brainware University, Barasat, Kolkata",
+          "period": "September 2024 - August 2025",
+          "description": "Academic leadership and quality-assurance responsibilities."
+        },
+        {
+          "title": "Dean, IQAC; Dean, Research; NBA Coordinator; HoD, Applied Science",
+          "subtitle": "Padmashri Dr. V. B. Kolte College of Engineering, Malkapur",
+          "period": "January - August 2024",
+          "description": "Led institutional quality, research, accreditation, and department responsibilities."
+        },
+        {
+          "title": "Dean, IQAC; HoD, Electrical Engineering; Chairperson, IPR Cell",
+          "subtitle": "G H Raisoni Institute of Engineering & Business Management, Jalgaon",
+          "period": "August 2019 - January 2024",
+          "description": "Also served as Officer-in-Charge for autonomous examinations and member of the Group Quality Assurance Cell."
         },
         {
           "title": "Assistant Professor",
-          "subtitle": "Previous College",
-          "period": "2013 - 2019",
-          "description": "Editorial Boards, Peer Review & Academic Events\nContributing to international scholarly standards as a Journal Editor, Web of Science / IEEE Reviewer, Conference Convenor, and lifelong learner across 45+ FDPs and STTPs."
+          "subtitle": "SSBT's College of Engineering & Technology, Bambhori, Jalgaon",
+          "period": "July 2018 - August 2019",
+          "description": ""
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "KBS College of Engineering, North Maharashtra Knowledge City, Jalgaon",
+          "period": "December 2014 - July 2018",
+          "description": ""
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "SSDP, Jamner",
+          "period": "May - December 2014",
+          "description": ""
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Institute of Science and Technology, Chandrakona, West Bengal",
+          "period": "April 2012 - January 2013",
+          "description": ""
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "SSGB College of Engineering & Technology, Bhusawal",
+          "period": "February - March 2012",
+          "description": ""
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Godavari College of Engineering, Jalgaon",
+          "period": "July 2011 - February 2012",
+          "description": ""
+        },
+        {
+          "title": "Lecturer",
+          "subtitle": "GHR Polytechnic, Savkheda",
+          "period": "January - June 2011",
+          "description": ""
+        },
+        {
+          "title": "Lecturer",
+          "subtitle": "JTM Polytechnic, Faizpur",
+          "period": "June 2010 - January 2011",
+          "description": ""
         }
       ]
     },
@@ -87,16 +148,28 @@
       "body": "",
       "items": [
         {
-          "title": "Ph.D. in Electrical Engineering",
-          "subtitle": "Orinetal University",
+          "title": "Ph.D. in Electrical & Electronics Engineering",
+          "subtitle": "Oriental University, Indore",
           "period": "2023",
-          "description": "Thesis on Harmonic Optimization for PV System Using Multilevel Inverter with Modified Switching Technique"
+          "description": "Awarded. Thesis: Harmonic Optimization for PV System Using Multilevel Inverter with Modified Switching Technique."
         },
         {
-          "title": "M.Tech in Electrical Power System",
-          "subtitle": "RGPV, Bhopal",
+          "title": "M.Tech. in Electrical Power Systems",
+          "subtitle": "Technocrats Institute of Technology & Science, Bhopal (RGPV)",
+          "period": "2018",
+          "description": "8.87/10 CGPA. Thesis: Power Quality Improvement by Shunt Active Power Filter using PI Control and P-Q Theory."
+        },
+        {
+          "title": "M.Tech. in VLSI Design",
+          "subtitle": "Institute of Science and Technology, West Bengal (WBUT)",
           "period": "2014",
-          "description": "Thesis Topic: Power Quality Improvement by Shunt Active Power Filter using PI Control and P-Q Theory"
+          "description": "9.60/10 CGPA. Thesis: Simulation Delay Model of a CMOS Inverter Driving RLC Load."
+        },
+        {
+          "title": "B.E. in Electrical Engineering",
+          "subtitle": "SSGB College of Engineering & Technology, Bhusawal (North Maharashtra University)",
+          "period": "2010",
+          "description": "First class with distinction."
         }
       ]
     },
@@ -105,89 +178,483 @@
       "type": "cards",
       "title": "Courses I Teach",
       "visible": true,
-      "body": "Basic Electrical Engineering\nElectrical Drives and Contro\nPower System Engineering\nElectro Magnetic Fields",
+      "body": "Courses and hands-on student project supervision in electrical engineering and renewable energy.",
       "items": [
         {
-          "title": "RDES",
-          "description": "Supervised model bulding and working on EV and Battery Health Monotoring",
-          "link": "",
-          "tags": [
-            "B.Tech",
-            "Semester 7"
-          ]
+          "title": "Basic Electrical Engineering",
+          "description": "Core undergraduate teaching.",
+          "tags": ["B.Tech"]
         },
         {
-          "title": "",
-          "description": "",
-          "link": "",
-          "tags": [
-            "B.Tech",
-            "Semester 3"
-          ]
+          "title": "Electrical Drives and Control",
+          "description": "Electrical drives, control systems, and applications.",
+          "tags": ["B.Tech"]
         },
         {
-          "title": "",
-          "description": "",
-          "link": "",
-          "tags": [
-            "Workshop"
-          ]
+          "title": "Power System Engineering",
+          "description": "Power systems and engineering applications.",
+          "tags": ["B.Tech"]
+        },
+        {
+          "title": "Electromagnetic Fields",
+          "description": "Fundamental concepts and electrical engineering applications.",
+          "tags": ["B.Tech"]
+        },
+        {
+          "title": "RDES Project Supervision",
+          "description": "Supervised student projects involving electric vehicles and battery health monitoring.",
+          "tags": ["Student projects"]
         }
       ]
     },
     {
       "id": "publications",
       "type": "list",
-      "title": "Publications",
+      "title": "Selected Publications",
       "visible": true,
       "body": "",
       "items": [
         {
-          "title": "\"Optimization of Solar Energy Using MPPT Techniques and Industry 4.0 Modelling\"",
-          "subtitle": "Published in Sustainable Operations and Computers (Elsevier / Scopus Indexed, ISSN: 2666-4127) • Co-authored with Dr. Pragya Nema, Mohd Zaheen Khan & Osama Khan.",
-          "year": "2024",
-          "link": ""
+          "title": "Smart Electricity Generation with Solar Technology - A Transformation",
+          "subtitle": "International Journal of Emerging Research in Electronics and Communication Engineering (IJERECE).",
+          "year": "2017"
+        },
+        {
+          "title": "Sustainable Trends and the Necessity of Improving Power Quality for a Future Smarter Nation by Smart Grid",
+          "subtitle": "International Journal of Innovations in Engineering and Science.",
+          "year": "2018"
+        },
+        {
+          "title": "Smart Grid - Sustainable Shaping of the Future Smarter Nation",
+          "subtitle": "International Journal of Emerging Technology and Advanced Engineering, Volume 8, Special Issue 10, pp. 101-107.",
+          "year": "2018"
+        },
+        {
+          "title": "Necessity for a Future Smarter Nation with Sustainable Trend - Smart Grid",
+          "subtitle": "PRATIBHA: International Journal of Science, Spirituality, Business and Technology.",
+          "year": "2018"
+        },
+        {
+          "title": "Smart IoT Automation for Advanced Home Security",
+          "subtitle": "International Journal of Electrical and Electronics Research.",
+          "year": "2020"
+        },
+        {
+          "title": "Smart Electricity Distribution Control and Relay Synchronization System",
+          "subtitle": "International Research Journal of Engineering and Technology, Volume 8, Issue 2, pp. 1681-1685.",
+          "year": "2021"
+        },
+        {
+          "title": "UV Floor Sanitization",
+          "subtitle": "International Research Journal of Engineering and Technology, Volume 8, Issue 3, pp. 419-422.",
+          "year": "2021"
+        },
+        {
+          "title": "Robot Navigation System with RFID and Sensors",
+          "subtitle": "International Research Journal of Engineering and Technology, Volume 8, Issue 4, pp. 249-252.",
+          "year": "2021"
+        },
+        {
+          "title": "Analysis of Solar Integrated Multilevel Inverter for Smart Grid Power Filters",
+          "subtitle": "IEEE Xplore, Proceedings of ICAECT 2021.",
+          "year": "2021",
+          "link": "https://doi.org/10.1109/ICAECT49130.2021.9392527"
+        },
+        {
+          "title": "Eleven-Level Inverter Topology with Photovoltaic Interface",
+          "subtitle": "IEEE Xplore, Proceedings of ICEPES 2021, MANIT Bhopal, pp. 1-5.",
+          "year": "2022",
+          "link": "https://doi.org/10.1109/ICEPES52894.2021.9699805"
+        },
+        {
+          "title": "Automatic Solar Panel Cleaner",
+          "subtitle": "International Research Journal of Engineering and Technology, Volume 9, Issue 8, pp. 1863-1866.",
+          "year": "2022"
+        },
+        {
+          "title": "New Generation Agriculture Technology",
+          "subtitle": "International Research Journal of Engineering and Technology, Volume 9, Issue 9, pp. 376-378.",
+          "year": "2022"
+        },
+        {
+          "title": "Comparative Design Analysis of Modified Solar-Based 15-Level Multilevel Inverter for Power Quality Improvement",
+          "subtitle": "Journal of Algebraic Statistics, ESCI indexed, Volume 13, Issue 3, pp. 1084-1095.",
+          "year": "2022"
+        },
+        {
+          "title": "Novel Topological Analysis of 27-Level Three-Phase Multilevel Inverter",
+          "subtitle": "NeuroQuantology, Scopus indexed, Volume 20, Number 14.",
+          "year": "2022",
+          "link": "https://doi.org/10.4704/nq.2022.20.14.NQ88052"
+        },
+        {
+          "title": "Optimization of Solar Energy Using MPPT Techniques and Industry 4.0 Modelling",
+          "subtitle": "Sustainable Operations and Computers, Scopus indexed, ISSN 2666-4127.",
+          "year": "2022",
+          "link": "https://doi.org/10.1016/j.susoc.2022.10.001"
+        },
+        {
+          "title": "Design and Implementation of Vehicle Theft Detection System",
+          "subtitle": "Journal of South India Journal of Social Sciences, UGC CARE listed.",
+          "year": ""
+        },
+        {
+          "title": "A Systematic Review of Detection and Prevention of Data Leakage Issues in Cloud Computing Environment",
+          "subtitle": "Journal of South India Journal of Social Sciences, UGC CARE listed.",
+          "year": ""
+        },
+        {
+          "title": "An IoT-Based Multilayer Bank Locker Security System",
+          "subtitle": "Journal of South India Journal of Social Sciences, UGC CARE listed.",
+          "year": ""
+        },
+        {
+          "title": "A Review on Human-Robot Interaction, Detection of Robot Collision and Safety Methods",
+          "subtitle": "Journal of Industrial Engineering.",
+          "year": ""
         }
+      ]
+    },
+    {
+      "id": "books",
+      "type": "list",
+      "title": "Books & Book Chapters",
+      "visible": true,
+      "body": "Book chapters published with Springer, CRC Press/Taylor & Francis, Routledge, and Wiley, alongside authored books in electrical engineering and renewable energy.",
+      "items": [
+        {
+          "title": "Comprehensive Topological Analysis of Solar Integrated Multilevel Inverter for Power Filters",
+          "subtitle": "Smart Technologies for Energy, Environment and Sustainable Development, Springer Proceedings in Energy.",
+          "year": "2022",
+          "link": "https://doi.org/10.1007/978-981-16-6875-3_3"
+        },
+        {
+          "title": "Introduction and Fundamentals of Solar Energy Collectors",
+          "subtitle": "Thermal Energy Systems: Design, Computational Techniques and Applications, CRC Press/Taylor & Francis.",
+          "year": "2023"
+        },
+        {
+          "title": "Advancements in Solar Thermal and Photovoltaic Systems",
+          "subtitle": "Thermal Energy Systems: Design, Computational Techniques and Applications, CRC Press/Taylor & Francis.",
+          "year": "2023"
+        },
+        {
+          "title": "Applications of IoT in Renewable Energy Sector: Smart Energy Management, Opportunities, Challenges and Applications",
+          "subtitle": "Highly Efficient Thermal Renewable Energy Systems: Design, Optimization and Applications, Routledge.",
+          "year": "2024"
+        },
+        {
+          "title": "Solar and Geothermal-Based Thermal Energy Storage for Building Applications",
+          "subtitle": "Highly Efficient Thermal Renewable Energy Systems: Design, Optimization and Applications, Routledge.",
+          "year": "2024"
+        },
+        {
+          "title": "Solar Power Potential of India: Thermal, Economical and Technological Advancements",
+          "subtitle": "Highly Efficient Thermal Renewable Energy Systems: Design, Optimization and Applications, Routledge.",
+          "year": "2024"
+        },
+        {
+          "title": "Optimizing Solar Air Heater Performance: A Comparative Analysis of Artificial Roughness Geometries",
+          "subtitle": "Clean Energy: Technology, Advances, and Applications, CRC Press/Taylor & Francis.",
+          "year": "2024"
+        },
+        {
+          "title": "Renewable Thermal Energy Systems: Sustainable, Modern and Reliable Energy",
+          "subtitle": "Heat Transfer Enhancement Techniques: Thermal Performance, Optimization and Applications, Wiley.",
+          "year": "2024"
+        },
+        {
+          "title": "Role of Lubrication in Electrical Systems: Challenges and Emerging Solutions",
+          "subtitle": "Performance Characterization of Lubricants, CRC Press/Taylor & Francis.",
+          "year": "2025"
+        },
+        {
+          "title": "Battery Thermal Management Systems: Technologies, Challenges, and Future Perspectives",
+          "subtitle": "Thermal Battery Management Systems for Hybrid and Electric Vehicles, Wiley.",
+          "year": "2025"
+        },
+        {
+          "title": "Battery Thermal Management in Hybrid Electric Vehicles",
+          "subtitle": "Thermal Battery Management Systems for Hybrid and Electric Vehicles, Wiley.",
+          "year": "2025"
+        },
+        {
+          "title": "The Future of Agriculture - An Unmanned Aerial Vehicle",
+          "subtitle": "Atharva Publications.",
+          "year": ""
+        },
+        {
+          "title": "Smart Grid",
+          "subtitle": "AIP Publication.",
+          "year": ""
+        },
+        {
+          "title": "Basics of Electrical Engineering",
+          "subtitle": "Spring Publication.",
+          "year": ""
+        },
+        {
+          "title": "Renewable Energy Conservation & Technologies",
+          "subtitle": "Writer's Publication.",
+          "year": ""
+        }
+      ]
+    },
+    {
+      "id": "ipr",
+      "type": "list",
+      "title": "Patents & Copyrights",
+      "visible": true,
+      "body": "Intellectual-property work includes published patent applications, two granted design patents, and registered copyrights.",
+      "items": [
+        {
+          "title": "IoT-Based Modern Utensil Washing Machine",
+          "subtitle": "Published patent application 202141054026.",
+          "year": "2021"
+        },
+        {
+          "title": "Smart Health Monitoring System Enabled Smart Grid Using ML and Big Data Analytics",
+          "subtitle": "Published patent application 202221002405.",
+          "year": "2022"
+        },
+        {
+          "title": "IoT-Based COVID-19 Testing Booth with Thermal Image Detection",
+          "subtitle": "Published patent application 202221000262.",
+          "year": "2022"
+        },
+        {
+          "title": "Movable Two-Wheeler Seat Cover",
+          "subtitle": "Published patent application 202221040270.",
+          "year": "2022"
+        },
+        {
+          "title": "Tracking the Maximum Power Point of Photovoltaic Grids Using Machine Learning and IoT",
+          "subtitle": "Published patent application 202241058661.",
+          "year": "2022"
+        },
+        {
+          "title": "IoT-Based Smart Waste Management Using Smart Dustbin",
+          "subtitle": "Published patent application 202321043204.",
+          "year": "2023"
+        },
+        {
+          "title": "Robust Quality Storage Solution with IoT-Governed Weather Monitoring",
+          "subtitle": "Published patent application 202321040662.",
+          "year": "2023"
+        },
+        {
+          "title": "Weight-Based Object Sorting Automation System Using an IoT Application",
+          "subtitle": "Published patent application 202421019898.",
+          "year": "2024"
+        },
+        {
+          "title": "SECURESHIELD - Ultimate Bike Helmet Locking System",
+          "subtitle": "Published patent application 202421026503.",
+          "year": "2024"
+        },
+        {
+          "title": "Smart Energy Distribution Control Unit for Renewable and Conventional Hybrid Power Systems",
+          "subtitle": "Published patent application 202621004445.",
+          "year": "2026"
+        },
+        {
+          "title": "Device to Manage Power Consumption",
+          "subtitle": "Granted design patent 447176-001.",
+          "year": "2025"
+        },
+        {
+          "title": "Equipment for Distribution or Control of Electric Power",
+          "subtitle": "Granted design patent 447704-001.",
+          "year": "2025"
+        },
+        {
+          "title": "Power Quality Improvement with Solar-Based 15-Level Multilevel Inverter",
+          "subtitle": "Copyright registration L-116723/2022.",
+          "year": "2022"
+        },
+        {
+          "title": "Automatic Solar Panel Cleaner Using Arduino",
+          "subtitle": "Copyright registration L-1167720/2022.",
+          "year": "2022"
+        },
+        {
+          "title": "Agricultural Robot",
+          "subtitle": "Copyright registration L-117850/2022.",
+          "year": "2022"
+        },
+        {
+          "title": "IoT-Based Weather and Remote Monitoring System",
+          "subtitle": "Copyright registration L-132141/2023.",
+          "year": "2023"
+        },
+        {
+          "title": "Secure Handheld Remote Control for Traffic Signal Operation During Peak Hours",
+          "subtitle": "Copyright registration L-132146/2023.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "type": "cards",
+      "title": "Academic Leadership & Service",
+      "visible": true,
+      "body": "Professional memberships: IEEE, IEI, ISTE, IACQER, and IRED.",
+      "items": [
+        {
+          "title": "Institutional leadership",
+          "description": "Former Associate Director, IQAC at Brainware University; Dean, IQAC and Dean, Research; NBA Coordinator; Head of Department; and Chairperson of the IPR Cell.",
+          "tags": ["Academic administration", "Quality assurance"]
+        },
+        {
+          "title": "Quality assurance and accreditation",
+          "description": "Contributed to institutional development planning under UGC guidelines, NAAC binary accreditation readiness, and group quality assurance.",
+          "tags": ["UGC IDP", "NAAC", "NBA"]
+        },
+        {
+          "title": "Institutional and industry engagement",
+          "description": "Board of Studies Chairperson in Electrical Engineering, national-level conference convenor, IIC Ambassador, and contributor to industry-institute MoUs.",
+          "tags": ["Board of Studies", "IIC", "Industry collaboration"]
+        },
+        {
+          "title": "Journal and conference reviewer",
+          "description": "Reviewer for IEEE MASCON 2021, IEEE AIC 2022, PCCDA 2024, the International Conference on Computer Vision and Robotics 2024, WCSC 2024, and IEEE-SPERT 2025. Journal reviewing includes IEEE Access, IET Circuits, Devices & Systems, The Journal of Engineering, International Journal of Electrical Power & Energy Systems, and Franklin Open.",
+          "tags": ["Peer review", "Technical program committees"]
+        },
+        {
+          "title": "Editorial roles",
+          "description": "Editor for IIP Publications' Futuristic Trends in Electrical Engineering and the International Journal of Materials, Manufacturing and Sustainable Technologies.",
+          "tags": ["Editorial service"]
+        },
+        {
+          "title": "Recognition",
+          "description": "The Lady Engineer Award 2025 from the Institution of Engineers (India). NPTEL SWAYAM recognition includes Superstar (January-June 2026) and Enthusiasts, Discipline Stars and Megastars (June-November 2026).",
+          "tags": ["IEI", "NPTEL SWAYAM"]
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "type": "list",
+      "title": "Professional Development",
+      "visible": true,
+      "body": "Selected faculty development programmes, technical training, workshops, and short-term programmes attended.",
+      "items": [
+        {"title": "Webinar on MATLAB", "subtitle": "Oriental University / IETE, Indore - May 2020", "year": "2020"},
+        {"title": "E-Learning Tools", "subtitle": "Ed Fly - May 2020", "year": "2020"},
+        {"title": "Outcome-Based Education: AICTE Margadarshan", "subtitle": "Government College of Engineering, Karad - May 2020", "year": "2020"},
+        {"title": "MATLAB", "subtitle": "D. Y. Patil and Design Tech, Mumbai - May 2020", "year": "2020"},
+        {"title": "MTED", "subtitle": "VNIT Nagpur - May 2020", "year": "2020"},
+        {"title": "Effective and Efficient Online Learning", "subtitle": "IIT Bombay, PMMMNMTT, MHRD - May 2020", "year": "2020"},
+        {"title": "Technical Teachers Training under ISTE", "subtitle": "VVIT, Pal - May 2020", "year": "2020"},
+        {"title": "OOTP", "subtitle": "Raisoni Group of Institutions - May-June 2020", "year": "2020"},
+        {"title": "Recent Advances in Engineering and Technology", "subtitle": "GHRCE Nagpur - June 2020", "year": "2020"},
+        {"title": "MOOCs and Moodle", "subtitle": "ADYPU, Lohegaon - December 2019", "year": "2019"},
+        {"title": "One-Day Workshop on R", "subtitle": "IIT Bombay - November 2019", "year": "2019"},
+        {"title": "Digital Leadership Course, Part 1", "subtitle": "QASPIR - April 2020", "year": "2020"},
+        {"title": "Complete Electrical Substation for Electrical Engineering", "subtitle": "Udemy - March 2020", "year": "2020"},
+        {"title": "Electrical Transformer Components", "subtitle": "Alison - April 2020", "year": "2020"},
+        {"title": "Power System Protection", "subtitle": "Tata Steel - April 2020", "year": "2020"},
+        {"title": "Power System Generation", "subtitle": "Tata Steel - May 2020", "year": "2020"},
+        {"title": "Robotics under ATAL", "subtitle": "Kurukshetra - June 2020", "year": "2020"},
+        {"title": "Alternative Power Generation Technologies; Power Factor and Harmonics", "subtitle": "Schneider - June 2020", "year": "2020"},
+        {"title": "Robotics under ATAL", "subtitle": "Udaipur - June 2020", "year": "2020"},
+        {"title": "Excel 2010", "subtitle": "CURSA - April 2020", "year": "2020"},
+        {"title": "FDP on NBA", "subtitle": "Bharati Vidyapeeth College of Engineering, Navi Mumbai - May 2020", "year": "2020"},
+        {"title": "Startup Lifecycle and Patent Registration", "subtitle": "Atharva College of Engineering, MSME / IEDC-DST - May 2020", "year": "2020"},
+        {"title": "Towards Cloud and Edge Computing in Electric Cars", "subtitle": "Providence College of Engineering / PESA - May 2020", "year": "2020"},
+        {"title": "Train-the-Teacher Programme on Online Learning Platforms", "subtitle": "KBC North Maharashtra University, Jalgaon - July 2020", "year": "2020"},
+        {"title": "Outcome-Based Education and Accreditation", "subtitle": "GHRIET Nagpur - September 2020", "year": "2020"},
+        {"title": "National Education Policy 2020: Higher Education Perspectives", "subtitle": "NITTTR Bhopal - September 2020", "year": "2020"},
+        {"title": "Energy Swaraj", "subtitle": "Energy Swaraj Foundation, KWATT Solutions and IIT Bombay - October 2020", "year": "2020"},
+        {"title": "Intellectual Property Rights and Patent Process", "subtitle": "G H Raisoni IEBM with RGNIIPM - October 2020", "year": "2020"},
+        {"title": "Use of Rubrics in Technical Institutions of India", "subtitle": "NITTTR Bhopal - December 2020", "year": "2020"},
+        {"title": "Global Warming, Power Electronics and Green Technology", "subtitle": "ATAL / SRM Valliammai Engineering College - May 2021", "year": "2021"},
+        {"title": "Renewable Energy Sources in Power Systems", "subtitle": "ATAL / Government Engineering College, Patan - July 2021", "year": "2021"},
+        {"title": "Examinations in Autonomy", "subtitle": "Raisoni Group of Institutions - August 2021", "year": "2021"},
+        {"title": "Curriculum Development in Light of NEP 2020", "subtitle": "Electronics & ICT Academies, IIITDM Jabalpur, IIT Roorkee, MNIT Jaipur and NIT Patna - August 2022", "year": "2022"},
+        {"title": "NEP 2020: Effective Implementation", "subtitle": "GHRIEBM Jalgaon - October 2022", "year": "2022"},
+        {"title": "ATAL Workshop on Smart Cities", "subtitle": "GHRCE Nagpur - December 2022", "year": "2022"},
+        {"title": "NEP Strategies for Autonomy", "subtitle": "NITTTR Kolkata - March 2023", "year": "2023"},
+        {"title": "Strengthening Research and Education through Digital Transformation", "subtitle": "Elsevier - October 2023", "year": "2023"},
+        {"title": "Data Analysis using Python Programming", "subtitle": "CSSR, Kolkata - July 2025", "year": "2025"},
+        {"title": "How to Write a Manuscript and Get It Published", "subtitle": "Elsevier - September 2025", "year": "2025"},
+        {"title": "Generative AI in the Publishing Community", "subtitle": "Elsevier - September 2025", "year": "2025"},
+        {"title": "2nd All India IQAC Workshop", "subtitle": "Uttaranchal University, Times Higher Education, TERI and NABET-QCI - June 2025", "year": "2025"},
+        {"title": "Advanced Trends in Optimization, Protection and Control of Electrical Systems", "subtitle": "ATAL / J. C. Bose University of Science and Technology - November 2025", "year": "2025"},
+        {"title": "NEP 2020 Orientation and Sensitization Programme", "subtitle": "MMTTC, National Institute of Technology Warangal - November 2025", "year": "2025"},
+        {"title": "Data Science and Electric Mobility: IPR Opportunities and Challenges", "subtitle": "ATAL / BITS Mesra - December 2025", "year": "2025"},
+        {"title": "AI Foundations Simplified: AI for Academic Leadership", "subtitle": "GHRCE Nagpur - April 2026", "year": "2026"}
+      ]
+    },
+    {
+      "id": "events",
+      "type": "list",
+      "title": "Conferences & Academic Events",
+      "visible": true,
+      "body": "Conference presentations, technical programmes, workshops, and academic events delivered or coordinated.",
+      "items": [
+        {"title": "Sustainable and Advanced Trends in Solar Energy for Generation of Electricity", "subtitle": "National Conference, TIT Bhopal (NCATEEE)", "year": "2017"},
+        {"title": "Modernised Electricity Generation with Solar Technology - A Boon", "subtitle": "National Conference, GCOE Jalgaon (NACCTESTM)", "year": "2017"},
+        {"title": "Smart Electricity Generation with Solar Technology - A Transformation", "subtitle": "International Conference, PIET Nagpur (ICIDFSC)", "year": "2017"},
+        {"title": "Sustainable Trends in Power Quality and Smart Grids", "subtitle": "National conferences at GCOE Jalgaon and TIT Bhopal", "year": "2018"},
+        {"title": "Smart Grid - Sustainable Shaping of the Future Smarter Nation", "subtitle": "First International Conference on Innovations & Engineering, Jalgaon", "year": "2018"},
+        {"title": "Comprehensive Topological Analysis of Solar Integrated Multilevel Inverter for Power Filters", "subtitle": "ICSTEESD, GHRCE Nagpur", "year": "2020"},
+        {"title": "Analysis of Solar Integrated Multilevel Inverter for Smart Grid Power Filters", "subtitle": "ICAECT, Bhilai", "year": "2021"},
+        {"title": "Eleven-Level Inverter Topology with Photovoltaic Interface", "subtitle": "IEEE ICEPES, MANIT Bhopal", "year": "2021"},
+        {"title": "Robot Navigation with RFID Sensors; Power Quality Improvement with Solar-Based 15-Level Inverter", "subtitle": "NC-ISEM, GHRIBM Jalgaon", "year": "2022"},
+        {"title": "Analytical Analysis of Advanced Emerging Trends in IoT", "subtitle": "International Conference on Innovations in Clean Energy Technologies, MANIT Bhopal", "year": "2023"},
+        {"title": "Robust Quality Storage Solution with IoT-Governed Weather Monitoring", "subtitle": "IEEE International Conference on Multidisciplinary Research in Technology and Management, Bengaluru", "year": "2023"},
+        {"title": "Estimation of Reliability Using the Inverse Exponential Distribution on N-Cascade System", "subtitle": "AMATHE 2024, Shivamogga", "year": "2024"},
+        {"title": "Chest X-Ray-Based AI Method for Detection of COVID-19-Infected Patients", "subtitle": "AMATHE 2025, Shivamogga", "year": "2025"},
+        {"title": "Hands-on Workshop on Emerging Industrial Trends in HV and Automation", "subtitle": "Jalgaon", "year": "2020"},
+        {"title": "Webinar on LVDC and DGA", "subtitle": "Technical webinar", "year": "2020"},
+        {"title": "Webinar on Energy Swaraj", "subtitle": "With Dr. Chetan Solanki, IIT Bombay", "year": "2020"},
+        {"title": "Webinar on Exam Writing Tips, Memory Booster and the Power of Habit", "subtitle": "Academic webinar", "year": "2020"},
+        {"title": "Hands-on STTP on Smart Grid Automation and Power Plant Sustainability", "subtitle": "Five-week short-term programme", "year": "2020"},
+        {"title": "STTP on Emerging Trends in Automation and Robotics", "subtitle": "Five-day programme", "year": "2021"},
+        {"title": "Webinar on the Nitty-Gritty of PI; Mock Tests and Virtual Labs for Diploma Students", "subtitle": "Academic and laboratory support programmes", "year": "2021"},
+        {"title": "Alumni Talk: Road to Becoming an Efficient Engineer", "subtitle": "Alumni engagement", "year": "2021"},
+        {"title": "Guest Lectures on Energy Swaraj, Emerging Solar PV Trends and the Next Era of Energy", "subtitle": "Guest lecture series", "year": "2021"},
+        {"title": "Power Converters and Electrical Safety; Electrical CAD; PLC, SCADA, HMI and VFD programmes", "subtitle": "Technical training and skill-development programmes", "year": "2022"},
+        {"title": "Guest Lecture on Recent Trends in Solar MPPT Technologies", "subtitle": "Technical guest lecture", "year": "2022"},
+        {"title": "Training on Solar Photovoltaic Technologies and Embedded Systems", "subtitle": "Technical training programme", "year": "2022"},
+        {"title": "National Conference on Cases of Sustainable Engineering Solutions (NCCASES)", "subtitle": "Conference organizer", "year": "2022"},
+        {"title": "Problem Identification and Optimization in Electrical Engineering", "subtitle": "Skill development programme with engineering and industry experts", "year": "2023"},
+        {"title": "Five-Day MATLAB Workshop", "subtitle": "Technical workshop", "year": "2023"},
+        {"title": "Training on Solar Photovoltaic Technologies and Embedded Systems", "subtitle": "Technical training programme", "year": "2023"},
+        {"title": "DIPEX Regional Round, Jalgaon", "subtitle": "Coordinator", "year": "2026"},
+        {"title": "Industrial Automation and PLC-SCADA Value-Added Course", "subtitle": "GHRCEM Jalgaon", "year": "2026"},
+        {"title": "Technorion National-Level Technical Fest", "subtitle": "Convenor, GHRCEM Jalgaon", "year": "2026"},
+        {"title": "IEI Chapter Activities", "subtitle": "Institute Coordinator, GHRCEM Jalgaon", "year": "Ongoing"}
       ]
     },
     {
       "id": "highlights",
       "type": "stats",
-      "title": "Highlights",
+      "title": "Honors & Highlights",
       "visible": true,
-      "body": "",
+      "body": "The Lady Engineer Award 2025, presented by the Institution of Engineers (India). NPTEL SWAYAM Superstar recognition (January-June 2026) and NPTEL Enthusiasts, Discipline Stars and Megastars recognition (June-November 2026).",
       "items": [
         {
           "value": "15+",
           "label": "Years teaching"
         },
         {
-          "value": "2500+",
-          "label": "Students taught"
-        },
-        {
-          "value": "21",
-          "label": "Research papers"
-        },
-        {
-          "value": "40",
-          "label": "Projects guided"
-        },
-        {
           "value": "10",
-          "label": "Patents Published"
+          "label": "Published patent applications"
         },
         {
           "value": "2",
-          "label": "Design Patents granted"
+          "label": "Granted design patents"
         },
         {
-          "value": "7",
-          "label": "Copyrights"
+          "value": "5",
+          "label": "Copyright registrations"
         },
         {
-          "value": "NPTEL STAR ",
-          "label": "NPTEL ENTHUSIASTS , NPTEL DISCIPLINE STARS, NPTEL SUPERSTAR and NPTEL MEGASTARS"
+          "value": "12",
+          "label": "Academic appointments"
         }
       ]
     },
